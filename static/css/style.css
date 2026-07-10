@@ -1,0 +1,58 @@
+body{
+    background-image: url('../images/lapi.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: cursive;
+    font-size: 30px;
+    color: beige;
+    
+
+}
+h2{
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+}
+header{
+    background-image: url('../images/glasses.avif');
+    background-size: cover;
+    background-position: center;
+    color: wheat;
+    padding: 20px;
+    text-align: center;
+    border-radius: 40px;
+    
+
+}
+nav li{
+    display: inline-block;
+    margin-right: 20px;
+    
+}
+nav li a{
+    color: bisque;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.tolo{
+    text-align: center;
+    flex-wrap: wrap;
+    font-size: 100px;
+    display: block;
+    flex: 1;
+    
+}
+.image{
+    border-radius: 60px;
+    flex: 1;
+    text-align: center;
+    margin-top: 20px;
+    min-width: 300px;
+}
